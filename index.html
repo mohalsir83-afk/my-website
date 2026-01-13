@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <title>محمد سراج | موقع شخصي</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      background: #121212;
+      color: #eee;
+      font-family: Arial, sans-serif;
+      margin: 0;
+      line-height: 1.6;
+    }
+    header {
+      text-align: center;
+      padding: 40px 20px;
+      background: #1e1e1e;
+    }
+    h2 {
+      color: #00adb5;
+    }
+    section {
+      padding: 40px 20px;
+      max-width: 800px;
+      margin: auto;
+    }
+    ul {
+      list-style: none;
+      padding: 0;
+    }
+    ul li {
+      background: #1e1e1e;
+      margin: 10px 0;
+      padding: 10px;
+      border-radius: 6px;
+    }
+    input, textarea, button {
+      width: 100%;
+      margin: 6px 0;
+      padding: 10px;
+      border-radius: 6px;
+      border: none;
+      font-size: 16px;
+    }
+    button {
+      background-color: #00adb5;
+      color: #000;
+      cursor: pointer;
+    }
+    button:hover {
+      background-color: #02cfd8;
+    }
+    .whatsapp-btn {
+      display: inline-block;
+      background-color: #25D366;
+      color: #fff;
+      padding: 10px 20px;
+      border-radius: 6px;
+      text-decoration: none;
+      margin-bottom: 15px;
+    }
+    .whatsapp-btn:hover {
+      background-color: #1ebe57;
+    }
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #1e1e1e;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>محمد سراج</h1>
+  <p>خدمات تقنية • مواقع ويب • حلول رقمية</p>
+</header>
+
+<section>
+  <h2>من أنا</h2>
+  <p>
+    أنا محمد سراج، مهتم بالتقنية والحلول الرقمية، أعمل على
+    تبسيط الأمور التقنية ومساعدة الأفراد على استخدام التكنولوجيا
+    بشكل عملي ومفيد، سواء في المواقع الإلكترونية أو الأجهزة
+    أو الحلول الرقمية الحديثة.
+  </p>
+</section>
+
+<section>
+  <h2>خدماتي</h2>
+  <ul>
+    <li>تصميم مواقع ويب بسيطة واحترافية</li>
+    <li>إعداد مواقع تعريفية شخصية أو تجارية</li>
+    <li>مساعدة تقنية وحلول مشاكل الأجهزة</li>
+    <li>استشارات تقنية للمبتدئين</li>
+  </ul>
+</section>
+
+<section>
+  <h2>تواصل معي</h2>
+  <p>اضغط على الزر للتواصل معي مباشرة عبر WhatsApp:</p>
+  <a href="https://wa.me/249115720312" target="_blank" class="whatsapp-btn">راسلني على WhatsApp</a>
+
+  <form id="contactForm">
+    <input type="text" placeholder="اسمك" required>
+    <input type="email" placeholder="بريدك الإلكتروني" required>
+    <textarea placeholder="اكتب رسالتك هنا" required></textarea>
+    <button type="submit">إرسال</button>
+  </form>
+  <p id="msg"></p>
+</section>
+
+<footer>
+  <p>© 2026 محمد سراج — جميع الحقوق محفوظة</p>
+</footer
+<script>
+  document.getElementById("contactForm").addEventListener("submit", function(e){
+    e.preventDefault();
+    document.getElementById("msg").innerText = "تم الإرسال بنجاح ✔";
+    this.reset();
+  });
+</script>
+
+</body>
+</html>
